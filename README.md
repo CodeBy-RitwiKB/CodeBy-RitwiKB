@@ -30,13 +30,11 @@
   
 #### 🔹 Frameworks & Libraries  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=sklearn,opencv,tensorflow" height="50" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="32" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="32" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" height="32" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" height="32" />
+  <img src="https://skillicons.dev/icons?i=sklearn,opencv" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="50" />
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="50" />
 </p>
 
 #### 🔹 Software & Platforms  
