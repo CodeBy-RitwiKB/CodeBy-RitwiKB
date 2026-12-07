@@ -27,15 +27,6 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql" height="50" />
 </p>
-  
-#### 🔹 Frameworks & Libraries  
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=sklearn,opencv" height="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="50" />
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="50" />
-</p>
 
 #### 🔹 Frameworks & Libraries  
 <p align="left">
@@ -47,12 +38,6 @@
   <img src="https://go-skill-icons.vercel.app/api/icons?i=vscode,git,github,jupyter,powerbi" height="50" />
 </p>
 
-#### 🔹 Software & Platforms  
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" height="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" height="50" />
-</p>
 
 ---
 
