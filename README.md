@@ -37,6 +37,16 @@
   <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" height="50" />
 </p>
 
+#### 🔹 Frameworks & Libraries  
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn,opencv,pandas,numpy,matplotlib,seaborn" height="50" />
+</p>
+
+#### 🔹 Software & Platforms  
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=vscode,git,github,jupyter,powerbi" height="50" />
+</p>
+
 #### 🔹 Software & Platforms  
 
 <p align="left">
