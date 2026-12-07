@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Hi 👋, I'm Ritwik Banerjee</h1>
-<h3 align="center">B.Tech Student | Aspiring Software Developer | AI-ML Enthusiast</h3>
+<h3 align="center"> Data Scientist | AI-ML Enthusiast | Hobbyist Web Developer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=AI/ML+Explorer;Vibe+Coder;Always+Learning+New+Things!&center=true&width=500&height=45&color=00E8FF&size=22">
