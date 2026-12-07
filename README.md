@@ -12,12 +12,12 @@
 ### 🚀 About Me
 <img align="right" width="175px" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-- 🎓 **B.Tech** Graduate | Specializing in **Data Science**
+- 🎓 Specializing in **Data Science**
 - 🔭 Focused on **Data Science, Machine Learning, and Predictive Analytics**
 - 🔍 Interested in **AI & Machine Learning, Web Development, and Data Analytics**
 - 💡 Passionate about building impactful, data-driven solutions through technology
 - 📚 Always learning & exploring something every single day
-- 🚀 Worked on: *Machine Learning, Power BI, NLP-based systems, Web Development, and Number Plate Recognition*
+- 🚀 Worked on: *Machine Learning, Power BI, NLP-based systems, Web Development*
 
 ---
 
