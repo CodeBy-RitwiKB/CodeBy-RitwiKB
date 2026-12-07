@@ -1,24 +1,23 @@
 
 
 <h1 align="center">Hi 👋, I'm Ritwik Banerjee</h1>
-<h3 align="center"> Data Scientist | AI-ML Enthusiast | Hobbyist Web Developer </h3>
+<h3 align="center">Data Scientist | AI-ML Enthusiast | Hobbyist Web Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI/ML+Explorer;Vibe+Coder;Always+Learning+New+Things!&center=true&width=500&height=45&color=00E8FF&size=22">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Scientist;AI%2FML+Explorer;Vibe+Coder;Always+Learning+New+Things!&center=true&width=500&height=45&color=00E8FF&size=22" />
 </p>
 
 ---
 
 ### 🚀 About Me
-<img align="right" width="175px" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" width="175px" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-- 🔭 Specializing in **Data Science**
-- 🔍 Interested in **AI & Machine Learning, Web Development and Data Analytics**
-- 💡 Passionate about building impactful solutions through technology
+- 🎓 **B.Tech** Graduate | Specializing in **Data Science**
+- 🔭 Focused on **Data Science, Machine Learning, and Predictive Analytics**
+- 🔍 Interested in **AI & Machine Learning, Web Development, and Data Analytics**
+- 💡 Passionate about building impactful, data-driven solutions through technology
 - 📚 Always learning & exploring something every single day
-- 🚀 Worked on: *Machine Learning, PowerBI, NLP-based systems, Web Development*
-
-
+- 🚀 Worked on: *Machine Learning, Power BI, NLP-based systems, Web Development, and Number Plate Recognition*
 
 ---
 
@@ -26,24 +25,27 @@
 
 #### 🔹 Languages & Tools  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql" height="50"/>
-
-<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql" height="50" />
+</p>
   
 #### 🔹 Frameworks & Libraries  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,seaborn,sklearn,opencv" height="50"/>
-  <img src="https://deepakrip007.wordpress.com/wp-content/uploads/2022/06/pandas-python.png" height="50"/>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrTWz33b86nfIrgaW9jE_t-7VCcqJtjL-pg&s" height="50"/>
+  <img src="https://skillicons.dev/icons?i=sklearn,opencv,tensorflow" height="50" />
 </p>
-
+<p align="left">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="32" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="32" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" height="32" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" height="32" />
+</p>
 
 #### 🔹 Software & Platforms  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" height="50"/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v7/icons/jupyter.svg" height="45"/>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrvSyvj8BDUx_a0If3L3Uwddocat7O9fjLA&s" height="45"/>
-
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" height="50" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="32" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="32" />
 </p>
 
 ---
@@ -51,11 +53,10 @@
 ### 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ritwik-banerjee-6559941b5"><img src="https://skillicons.dev/icons?i=linkedin" height="45"></a>
-  <a href="mailto:kritwikbanerjee27@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45"></a>
-  <a href="https://github.com/CodeBy-RitwiKB"><img src="https://skillicons.dev/icons?i=github" height="45"></a>
+  <a href="https://www.linkedin.com/in/ritwik-banerjee-6559941b5"><img src="https://skillicons.dev/icons?i=linkedin" height="45" /></a>
+  <a href="mailto:kritwikbanerjee27@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" /></a>
+  <a href="https://github.com/CodeBy-RitwiKB"><img src="https://skillicons.dev/icons?i=github" height="45" /></a>
 </p>
-
 
 
 
