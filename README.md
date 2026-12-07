@@ -41,11 +41,10 @@
 
 #### 🔹 Software & Platforms  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" height="50" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="32" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="32" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" height="50"/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v7/icons/jupyter.svg" height="45"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrvSyvj8BDUx_a0If3L3Uwddocat7O9fjLA&s" height="45"/>
+
 </p>
 
 ---
