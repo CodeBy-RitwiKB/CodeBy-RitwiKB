@@ -16,7 +16,7 @@
 - 🔍 Interested in **AI & Machine Learning, Web Development and Data Analytics**
 - 💡 Passionate about building impactful solutions through technology
 - 📚 Always learning & exploring something every single day
-- 🚀 Worked on: *Machine Learning, PowerBI, NLP-based systems,web Development and Number Plate Recognition*
+- 🚀 Worked on: *Machine Learning, PowerBI, NLP-based systems, Web Development*
 
 
 
